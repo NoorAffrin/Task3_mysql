@@ -1,0 +1,10 @@
+Screenshots generated:
+- screenshots/select_users.png
+- screenshots/orders_gt_500.png
+- screenshots/orders_order_by_amount_desc.png
+- screenshots/revenue_by_user.png
+- screenshots/inner_join_users_orders.png
+- screenshots/left_join_users_orders.png
+- screenshots/arpu.png
+- screenshots/users_spent_above_avg.png
+- screenshots/user_revenue_view.png
