@@ -1,5 +1,3 @@
--- TASK 3: MySQL SQL file for Data Analysis (ecommerce_db)
--- Run these commands in MySQL Workbench (or mysql CLI)
 
 CREATE DATABASE IF NOT EXISTS ecommerce_db;
 USE ecommerce_db;
